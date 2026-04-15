@@ -12,14 +12,14 @@ import HistoryScreen from "./screens/HistoryScreen";
 
 const Tab = createBottomTabNavigator();
 
-// 🔥 ICON TEMPLATE (dùng chung)
+
 const iconImg = (source: any, focused: boolean) => (
   <Image
     source={source}
     style={{
       width: 24,
       height: 24,
-      tintColor: focused ? "#4DA3FF" : "#999", // 👉 đổi màu
+      tintColor: focused ? "#4DA3FF" : "#999", // 
     }}
     resizeMode="contain"
   />
@@ -33,7 +33,7 @@ export default function Navigation() {
     headerShown: false,
     tabBarShowLabel: false,
     tabBarStyle: ((route) => {
-      // Nếu tên màn hình là Scan, thì ẩn đi, ngược lại hiện bình thường
+      
       if (route.name === "Scan") {
         return { display: "none" };
       }
@@ -47,7 +47,7 @@ export default function Navigation() {
   })}
 >
 
-        {/* HOME */}
+     
         <Tab.Screen
           name="Home"
           component={HomeScreen}
@@ -57,7 +57,7 @@ export default function Navigation() {
           }}
         />
 
-        {/* NOTIFY */}
+        
         <Tab.Screen
           name="Notify"
           component={NotificationScreen}
@@ -67,7 +67,7 @@ export default function Navigation() {
           }}
         />
 
-        {/* 🔥 SCAN (GIỮA) */}
+     
         <Tab.Screen
           name="Scan"
           component={ScanScreen}

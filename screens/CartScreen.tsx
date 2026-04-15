@@ -79,7 +79,7 @@ const styles = StyleSheet.create({
   qtyBox: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 10, padding: 5 },
   qtySymbol: { paddingHorizontal: 10, fontSize: 18, color: '#CBD5E0' },
   qtyNum: { fontWeight: 'bold', fontSize: 16 },
-  footer: { paddingBottom: 160 }, // Chừa chỗ cho Tab Bar cao của bạn
+  footer: { paddingBottom: 160 }, 
   totalRow: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: 15 },
   totalLabel: { fontSize: 18, fontWeight: 'bold' },
   totalValue: { fontSize: 18, fontWeight: 'bold', color: '#F6AD55' },

@@ -19,7 +19,7 @@ export default function ScanScreen({ navigation }: any) {
       {/* Khu vực ảnh quét */}
       <View style={styles.scanArea}>
         <Image 
-          source={require('../assets/nuoccam.png')} // Thay bằng ảnh nước cam của bạn
+          source={require('../assets/nuoccam.png')} 
           style={styles.bgImage} 
         />
         <View style={styles.scanFrame}>
@@ -41,7 +41,7 @@ export default function ScanScreen({ navigation }: any) {
             </View>
           </View>
           
-          {/* NÚT DẤU CỘNG CHUYỂN SANG CART */}
+        
           <TouchableOpacity 
             style={styles.addButton} 
             onPress={() => navigation.navigate('Cart')}
